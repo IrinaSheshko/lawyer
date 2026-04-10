@@ -2,7 +2,7 @@
 
 Профессиональный лендинг для адвокатского бюро, специализирующегося на семейном праве.
 
-## 🚀 [Live Demo](https://IrinaSheshko.github.io/Specter-LAW/)
+## 🚀 [Live Demo](https://IrinaSheshko.github.io/Lawyer/)
 
 ---
 
